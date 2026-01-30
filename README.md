@@ -1,54 +1,59 @@
-# Welcome to Tenten's github!
+# Hey, I'm Tenten!
 
-- 👋 Hi, I’m @chayasin or Tenten is my nickname
-- 👀 I’m very interested in Adaptive Learning (Reinforcement learning model), however I didn't have much oppotunity to work with this IRL, Please contact me if you want to collab!.
-- 🌱 I’m a data scientist at an insurance company and also a founder of a start up tech company :)
-- 📫 How to reach me: contact me here on github or check out my linkedin -> https://www.linkedin.com/in/chayasin/
+**Data Engineer** based in Thailand, passionate about building robust data infrastructure and exploring privacy-preserving technologies.
 
-# About my Github
+## What I'm Working On
 
-I will update my projects which I have worked on. (Yes, without confidential data)
+- Building data pipelines and workflow orchestration with **Apache Airflow**
+- Exploring **MCP (Model Context Protocol)** integrations for Airflow, GitHub, and database systems
+- Diving deep into **data privacy technologies** - homomorphic encryption, synthetic data generation, and Private Set Intersection
+- Developing executive dashboards and predictive models for portfolio analytics
 
-# About me
+## Tech Stack
 
-## Skills
+### Data Engineering & Orchestration
+- Apache Airflow, ETL/ELT pipelines, data quality frameworks
+- PostgreSQL, data lakes & warehouses architecture
 
-- Advanced statistical and mathematical modelling
-- Optimal control of differential equations model
-- Deep knowledge of machine learning models
-- Good at pitching
+### Cloud & Infrastructure
+- **AWS**: Athena, S3, EC2, Lambda
+- Docker, Docker Compose, Kubernetes
+- Infrastructure automation & cost optimization
 
-## Programming language
+### Programming
+- **Python**: Data engineering, ML pipelines, API development
+- **JavaScript**: React, Node.js, Next.js
+- **R**: Statistical modeling
+- **SQL**: Complex analytics & optimization
 
-- Python (Data Science, Machine learning, Data Engineering, Web Scraping/Crawling, and API)
-- JavaScripts (REACT, NodeJS, NextJS)
-- R (Mainly for data science stuff such as glm, random-forest, etc.)
-- Matlab (Optmization model)
+### Visualization
+- Power BI, Google Data Studio, custom dashboards
 
-## Tools
+## Interests
 
-- AWS lover and also work with Huawei Cloud (<also good at this), GCP, and azure.
-- Docker, Docker Compose, and basic kubernetes.
-- Very good at Power BI / Google Data Studio (I love data visualisation!)
+- Privacy-preserving technologies (secure aggregation, data masking)
+- Cloud architecture optimization
+- Synthetic data generation
+- Building automated workflows
 
-## Language Skills
+## Beyond Code
 
-- I am native thais - professional at writing and speaking
-- English: Professional working proficiency
-- Currently Studying Chinese
+- Coffee enthusiast - exploring varieties and roasting techniques
+- Creative cooking - fusion experiments like salmon spring rolls
+- Music - saxophone, piano, and composing with Sibelius/MuseScore
+- Design - Photoshop & Illustrator
+- Platformer games (Mario-type)
 
-## Hobbies
+## Languages
 
-- I can play saxophone and piano 
-- I can write music score using Sibelius/MuseScore - very well.
-- I can make music using Garageband/Bandlab
-- I can do graphic design stuff using Photoshop/Illstrator - very well.
-- I read books and watch movies a lot!
-- Skilled in platformer games (Mario type games)
+- Thai (Native)
+- English (Professional)
 
-Ps. I love milk coffee
+## Let's Connect
 
-<!---
-chayasin/chayasin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- GitHub: [@chayasin](https://github.com/chayasin)
+- LinkedIn: [chayasin](https://www.linkedin.com/in/chayasin/)
+
+---
+
+*Open to collaborations on data engineering, privacy tech, and interesting data challenges!*
